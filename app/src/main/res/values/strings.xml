@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Qazan</string>
+    <string name="app_tagline">Your family recipes in one place</string>
+
+    <!-- Common -->
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_retry">Try again</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_clear_search">Clear search</string>
+    <string name="loading">Loading</string>
+    <string name="error_title">Something went wrong</string>
+
+    <!-- Errors -->
+    <string name="error_network">No internet connection. Check it and try again.</string>
+    <string name="error_server">The recipe service is not responding. Try again later.</string>
+    <string name="error_not_found">We couldn\'t find this item.</string>
+    <string name="error_unauthorized">You don\'t have access. Sign in again.</string>
+    <string name="error_invalid_credentials">Wrong email or password.</string>
+    <string name="error_email_in_use">An account with this email already exists.</string>
+    <string name="error_weak_password">This password is too weak.</string>
+    <string name="error_too_many_requests">Too many attempts. Wait a little and try again.</string>
+    <string name="error_unknown">Unexpected error. Try again.</string>
+
+    <!-- Navigation -->
+    <string name="nav_recipes">Recipes</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Auth -->
+    <string name="auth_sign_in_title">Welcome back</string>
+    <string name="auth_sign_up_title">Create an account</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_confirm_password">Repeat password</string>
+    <string name="auth_show_password">Show password</string>
+    <string name="auth_hide_password">Hide password</string>
+    <string name="auth_sign_in">Sign in</string>
+    <string name="auth_sign_up">Sign up</string>
+    <string name="auth_switch_to_sign_up">No account yet? Sign up</string>
+    <string name="auth_switch_to_sign_in">Already have an account? Sign in</string>
+    <string name="auth_error_email">Enter a valid email, for example name@mail.com</string>
+    <string name="auth_error_password">Use at least 6 characters</string>
+    <string name="auth_error_confirm">Passwords don\'t match</string>
+
+    <!-- Recipes list -->
+    <string name="recipes_title">My recipes</string>
+    <string name="recipes_search">Search by title or ingredient</string>
+    <string name="recipes_add">Add recipe</string>
+    <string name="recipes_empty_title">No recipes yet</string>
+    <string name="recipes_empty_text">Add your first recipe or save one from Discover.</string>
+    <string name="recipes_not_found_title">Nothing found</string>
+    <string name="recipes_not_found_text">Try another title or ingredient.</string>
+    <string name="recipes_sync_failed">Cloud sync is paused. Your recipes are saved on this device.</string>
+    <string name="recipe_favorite_add">Add to favorites</string>
+    <string name="recipe_favorite_remove">Remove from favorites</string>
+    <string name="recipe_minutes">%1$d min</string>
+
+    <!-- Recipe details -->
+    <string name="details_title">Recipe</string>
+    <string name="details_ingredients">Ingredients</string>
+    <string name="details_steps">Steps</string>
+    <string name="details_delete_title">Delete this recipe?</string>
+    <string name="details_delete_text">\"%1$s\" will be removed from this device and from the cloud.</string>
+    <string name="details_deleted">Recipe deleted</string>
+    <string name="details_missing_title">Recipe not found</string>
+    <string name="details_missing_text">It may have been deleted on another device.</string>
+
+    <!-- Cooking timer -->
+    <string name="timer_title">Cooking timer</string>
+    <string name="timer_start">Start %1$d min</string>
+    <string name="timer_stop">Stop timer</string>
+    <string name="timer_other_running">A timer is running for \"%1$s\". Starting a new one replaces it.</string>
+    <string name="timer_permission_text">Qazan uses a notification to tell you when the food is ready, even if the app is closed. Without it you will see the countdown only on this screen.</string>
+    <string name="timer_channel_running">Running timer</string>
+    <string name="timer_channel_finished">Timer finished</string>
+    <string name="timer_notification_running">Cooking: %1$s</string>
+    <string name="timer_notification_finished">%1$s is ready</string>
+    <string name="timer_notification_finished_text">The cooking timer has finished.</string>
+
+    <!-- Edit recipe -->
+    <string name="edit_title_new">New recipe</string>
+    <string name="edit_title_existing">Edit recipe</string>
+    <string name="edit_field_title">Title</string>
+    <string name="edit_field_category">Category</string>
+    <string name="edit_field_time">Cooking time, minutes (optional)</string>
+    <string name="edit_field_ingredients">Ingredients</string>
+    <string name="edit_field_ingredients_hint">One ingredient per line</string>
+    <string name="edit_field_steps">Steps</string>
+    <string name="edit_save">Save recipe</string>
+    <string name="edit_saved">Recipe saved</string>
+    <string name="edit_photo_take">Take a photo</string>
+    <string name="edit_photo_retake">Retake photo</string>
+    <string name="edit_photo_remove">Remove photo</string>
+    <string name="edit_photo_description">Photo of the dish</string>
+    <string name="edit_no_camera">There is no camera app on this device.</string>
+    <string name="edit_error_title">Enter a title</string>
+    <string name="edit_error_ingredients">Add at least one ingredient</string>
+    <string name="edit_error_steps">Describe how to cook it</string>
+    <string name="edit_error_time">Enter a number from 1 to 1440</string>
+
+    <!-- Permissions -->
+    <string name="permission_denied_title">Permission needed</string>
+    <string name="permission_camera_text">Qazan needs the camera to take a photo of your dish. You can still save the recipe without a photo.</string>
+    <string name="permission_allow">Allow</string>
+    <string name="permission_open_settings">Open settings</string>
+    <string name="permission_not_now">Not now</string>
+
+    <!-- Discover -->
+    <string name="discover_title">Discover</string>
+    <string name="discover_search">Search dishes</string>
+    <string name="discover_empty_title">No dishes found</string>
+    <string name="discover_empty_text">Try another name or pick a category.</string>
+    <string name="discover_offline">You are offline. Showing saved results.</string>
+    <string name="meal_save">Save to my recipes</string>
+    <string name="meal_already_saved">In my recipes</string>
+    <string name="meal_saved">Saved to your recipes</string>
+
+    <!-- Meal categories -->
+    <string name="meal_category_beef">Beef</string>
+    <string name="meal_category_breakfast">Breakfast</string>
+    <string name="meal_category_chicken">Chicken</string>
+    <string name="meal_category_dessert">Dessert</string>
+    <string name="meal_category_lamb">Lamb</string>
+    <string name="meal_category_pasta">Pasta</string>
+    <string name="meal_category_seafood">Seafood</string>
+    <string name="meal_category_vegetarian">Vegetarian</string>
+
+    <!-- Recipe categories -->
+    <string name="category_breakfast">Breakfast</string>
+    <string name="category_main">Main dish</string>
+    <string name="category_soup">Soup</string>
+    <string name="category_salad">Salad</string>
+    <string name="category_baking">Baking</string>
+    <string name="category_dessert">Dessert</string>
+    <string name="category_drink">Drink</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_account">Account</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">Same as device</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_sort">Sort my recipes by</string>
+    <string name="settings_sort_newest">Newest first</string>
+    <string name="settings_sort_title">Title</string>
+    <string name="settings_sort_time">Cooking time</string>
+    <string name="settings_sign_out">Sign out</string>
+    <string name="settings_sign_out_title">Sign out?</string>
+    <string name="settings_sign_out_text">Your recipes stay in the cloud and will be back after you sign in.</string>
+</resources>

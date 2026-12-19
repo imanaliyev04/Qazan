@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Steam -->
+    <path
+        android:pathData="M46,42 C42,38 50,35 46,30"
+        android:strokeWidth="3"
+        android:strokeColor="#F2B84B"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M54,42 C50,38 58,35 54,30"
+        android:strokeWidth="3"
+        android:strokeColor="#F2B84B"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M62,42 C58,38 66,35 62,30"
+        android:strokeWidth="3"
+        android:strokeColor="#F2B84B"
+        android:strokeLineCap="round" />
+    <!-- Round cauldron with a flat rim and two handles -->
+    <path
+        android:fillColor="#F6F8F4"
+        android:pathData="M33,52 L75,52 C75,67 66,77 54,77 C42,77 33,67 33,52 Z" />
+    <path
+        android:pathData="M30,50 L78,50"
+        android:strokeWidth="5"
+        android:strokeColor="#F2B84B"
+        android:strokeLineCap="round" />
+</vector>
