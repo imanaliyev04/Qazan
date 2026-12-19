@@ -6,6 +6,10 @@ on:
     tags: ["v*"]
   pull_request:
   workflow_dispatch:
+    inputs:
+      version:
+        description: Version to release, for example v1.0. Leave empty to only build.
+        required: false
 
 permissions:
   contents: write
@@ -54,11 +58,12 @@ jobs:
           name: app-debug
           path: app/build/outputs/apk/debug/app-debug.apk
 
-      # A tag such as v1.0 publishes the APK, but only when it is built with the real config.
+      # A version tag, or a manual run with a version, publishes the APK, but only when it is built with the real config.
       - name: Publish release
-        if: startsWith(github.ref, 'refs/tags/v') && env.GOOGLE_SERVICES_JSON != ''
+        if: (startsWith(github.ref, 'refs/tags/v') || inputs.version != '') && env.GOOGLE_SERVICES_JSON != ''
         env:
           GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version || github.ref_name }}
         run: |
-          gh release create "$GITHUB_REF_NAME" app/build/outputs/apk/debug/app-debug.apk \
-            --title "Qazan $GITHUB_REF_NAME" --generate-notes
+          gh release create "$VERSION" app/build/outputs/apk/debug/app-debug.apk \
+            --title "Qazan $VERSION" --target "$GITHUB_SHA" --generate-notes
