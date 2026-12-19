@@ -57,7 +57,7 @@ flowchart TD
 
 ## Demo video and APK
 
-- Demo video (2 minutes): _add the link_
+- Demo video (2 minutes): [docs/demo/qazan-demo.mp4](docs/demo/qazan-demo.mp4)
 - Debug APK: see **Releases** of this repository
 
 ## Setup
