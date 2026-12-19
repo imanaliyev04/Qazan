@@ -51,11 +51,9 @@ flowchart TD
 
 ## Screenshots
 
-<!-- Put the files into docs/screenshots and uncomment the table. At least one must be in dark theme.
-| Recipes | Details | New recipe | Discover | Dark theme |
-|---|---|---|---|---|
-| ![](docs/screenshots/recipes.png) | ![](docs/screenshots/details.png) | ![](docs/screenshots/edit.png) | ![](docs/screenshots/discover.png) | ![](docs/screenshots/dark.png) |
--->
+| Recipes | Details and timer | Edit recipe | Discover | Offline cache | Dark theme |
+|---|---|---|---|---|---|
+| ![Recipes](docs/screenshots/recipes.png) | ![Details and timer](docs/screenshots/details.png) | ![Edit recipe](docs/screenshots/edit.png) | ![Discover](docs/screenshots/discover.png) | ![Offline cache](docs/screenshots/offline.png) | ![Dark theme](docs/screenshots/dark.png) |
 
 ## Demo video and APK
 
